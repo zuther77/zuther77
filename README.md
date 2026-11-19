@@ -5,8 +5,9 @@ I like to build and break things
 - ⚡ Fun fact: I have 113 open chrome tabs on my phone
 
 ## 🔭 Currently Working On
-- 🚀 **[FormCheck](https://github.com/zuther77/FormCheck)** - App for checking exercise form for compound movements. Uses Yolo for pose check. Runs completely local.
-- 🚀 **[ai-roi](https://github.com/zuther77/ai-roi)** - AI generated music livestreamed on YT. AI radio over internet hence ai-roi ;)
+- 🚀 **[PaperTrader](https://github.com/zuther77/PaperTrader)** - A sandbox envirnoment where you can turn test your trading strategies on real market data 
+- 🚀 **[captAI](https://github.com/zuther77/captAI)** - A native, local-first macOS utility for capturing the screen, copying text with on-device OCR, and discussing captures with an AI assistant.
+- 
 
 
 
