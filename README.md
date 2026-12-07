@@ -6,7 +6,7 @@ I like to build and break things
 
 ## 🔭 Currently Working On
 - 🚀 **[PaperTrader](https://github.com/zuther77/PaperTrader)** - A sandbox envirnoment where you can turn test your trading strategies on real market data 
-- 🚀 **[captAI](https://github.com/zuther77/captAI)** - A native, local-first macOS utility for capturing the screen, copying text with on-device OCR, and discussing captures with an AI assistant.
+- 🚀 **[bizmoid](https://github.com/zuther77/bizmoid)** - A native, local-first macOS utility for capturing the screen, copying text with on-device OCR, and discussing captures with an AI assistant.
 
 
 
